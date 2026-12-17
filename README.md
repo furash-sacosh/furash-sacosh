@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá! Eu sou Enzo Ferro 👋
 
-<!--
-**furash-sacosh/furash-sacosh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante e estou aprendendo desenvolvimento web através do Programa Trilhas.
 
-Here are some ideas to get you started:
+Tenho interesse em tecnologia e programação, principalmente no desenvolvimento de sites e aplicações. Atualmente, estou aprimorando meus conhecimentos e colocando em prática o que aprendo por meio de pequenos projetos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias que estou estudando
+- HTML
+- CSS
+- JavaScript
+- Git e GitHub
+
+### Projetos
+- **Portfólio pessoal:** um espaço para apresentar meus trabalhos e conhecimentos.
+- **Sistema Gamers:** projeto desenvolvido para gerenciamento de equipes de e-sports.
+- **Formulário de inscrição:** projeto desenvolvido durante o Programa Trilhas, utilizando HTML, CSS e JavaScript.
+
+### Contato
+- [GitHub](https://github.com/furash-sacosh)
+- Portfólio: 
