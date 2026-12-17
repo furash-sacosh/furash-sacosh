@@ -7,7 +7,7 @@ Tenho interesse em tecnologia e programação, principalmente no desenvolvimento
 ### Tecnologias que estou estudando
 - **HTML e CSS**
 - **JavaScript**
-- *8TypeScript**
+- **TypeScript**
 - **React**
 - **Git e GitHub**
 
