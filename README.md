@@ -5,11 +5,11 @@ Sou estudante e estou aprendendo desenvolvimento web através do Programa Trilha
 Tenho interesse em tecnologia e programação, principalmente no desenvolvimento de sites e aplicações. Atualmente, estou aprimorando meus conhecimentos e colocando em prática o que aprendo por meio de pequenos projetos.
 
 ### Tecnologias que estou estudando
-- HTML e CSS
-- JavaScript
-- TypeScript
-- React
-- Git e GitHub
+- **HTML e CSS**
+- **JavaScript**
+- *8TypeScript**
+- **React**
+- **Git e GitHub**
 
 ### Projetos
 - **Portfólio pessoal:** um espaço para apresentar meus trabalhos e conhecimentos.
