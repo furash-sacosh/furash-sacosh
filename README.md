@@ -5,9 +5,10 @@ Sou estudante e estou aprendendo desenvolvimento web através do Programa Trilha
 Tenho interesse em tecnologia e programação, principalmente no desenvolvimento de sites e aplicações. Atualmente, estou aprimorando meus conhecimentos e colocando em prática o que aprendo por meio de pequenos projetos.
 
 ### Tecnologias que estou estudando
-- HTML
-- CSS
+- HTML e CSS
 - JavaScript
+- TypeScript
+- React
 - Git e GitHub
 
 ### Projetos
@@ -17,4 +18,4 @@ Tenho interesse em tecnologia e programação, principalmente no desenvolvimento
 
 ### Contato
 - [GitHub](https://github.com/furash-sacosh)
-- Portfólio: 
+- [Portfólio](https://furash-sacosh.github.io/Trilhas---Desafio-01-Meu-portfolio/)
